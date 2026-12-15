@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  font-family: system-ui, sans-serif;
+}
+
+/* Penambahan: gaya tombol */
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+#container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 960px;
+  height: 960px;
+  border: 2px solid #333;
+  background-color: #000;
+}
+
+/* Penambahan: ukuran kotak memakai variabel CSS --grid-size */
+.square {
+  flex: 0 0 calc(100% / var(--grid-size, 16));
+  height: calc(100% / var(--grid-size, 16));
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+}
+
+.square.drawn {
+  background-color: #2563eb;
+}
